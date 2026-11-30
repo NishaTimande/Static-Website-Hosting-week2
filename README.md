@@ -23,6 +23,7 @@ Website is live and working successfully on S3 Endpoint URL.
 - Clicked Create Bucket
 
 ![Step 1 - Create Bucket](./screenshots/Screenshot (34).png)
+![Step 1 - Create Bucket](Screenshot%20(34).png)
 
 ### Step 2: Uncheck Block All Public Access for the Bucket
 - Went to Bucket > Permissions Tab
