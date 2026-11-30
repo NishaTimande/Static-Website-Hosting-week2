@@ -1,3 +1,4 @@
+
 # AWS S3 Static Website Hosting 
 
 ## 1. Project Overview
@@ -29,21 +30,19 @@ Website is live and working successfully on S3 Endpoint URL.
 - Unchecked Block all public access
 - Saved Changes to allow public access for website hosting
 
-![Step 2 - Block Public Access](./screenshots/step2-block-public-access.png)
 
 ### Step 3: Enable Static Website Hosting in the Properties Tab
 - Went to Bucket > Properties Tab
 - Scrolled to Static Website Hosting > Clicked Edit
 - Selected Enable
 
-![Step 3 - Enable Hosting](./screenshots/step3-enable-hosting.png)
 
 ### Step 4: Set index.html as the Index Document and error.html as Error Document
 - Index Document: index.html
 - Error Document: error.html
 - Saved Changes
 
-![Step 4 - Index and Error Document](./screenshots/step4-index-error.png)
+![Step 4 - Index and Error Document](Screenshot%20(34).png)
 
 ### Step 5: Upload All Website Files to the Bucket
 Uploaded following files to the S3 Bucket:
