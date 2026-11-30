@@ -66,30 +66,14 @@ http://nisha-static-website-123.s3-website-ap-southeast-2.amazonaws.com
 - Pasted Endpoint URL in Browser
 - Website loaded successfully - Verified
 
-![Step 8 - Website Live](./screenshots/step8-website-live.png)
+![Step 8 - Website Live](Screenshot%20(38).png)
 
-### Step 9: Optional - Create a CloudFront Distribution Pointing to the S3 Endpoint
-- Created CloudFront Distribution with S3 Endpoint as Origin
-- This makes website faster and handles multiple users easily
 
-![Step 9 - CloudFront](./screenshots/step9-cloudfront.png)
-
-### Step 10: Optional - Configure a Custom Domain Using Route 53
-- Created Hosted Zone in Route 53
-- Added A Record pointing to CloudFront Distribution
-
-![Step 10 - Route 53](./screenshots/step10-route53.png)
-
-### Step 11: Document All Steps with Screenshots
-All steps are documented in this README with screenshots as proof of successful implementation.
-
-## 4. Project Structure
+##  Project Structure
 
     my-website/
     ├── index.html
     ├── error.html
-    ├── style.css
-    ├── screenshots/
     │   ├── step1-create-bucket.png
     │   ├── step2-block-public-access.png
     │   ├── step3-enable-hosting.png
@@ -98,14 +82,8 @@ All steps are documented in this README with screenshots as proof of successful 
     │   ├── step6-bucket-policy.png
     │   ├── step7-endpoint-url.png
     │   ├── step8-website-live.png
-    │   ├── step9-cloudfront.png
-    │   └── step10-route53.png
     └── README.md
 
 ## 5. Conclusion
 This project was successfully performed. The static website is hosted on AWS S3 and is publicly accessible.
 S3 provides high availability, durability and scalability, so even if multiple users visit at the same time, the website will not crash.
-
-## 6. Author
-**Name:** Nisha Parsade
-**Subject:** Cloud Computing Practical
