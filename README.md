@@ -47,8 +47,6 @@ Website is live and working successfully on S3 Endpoint URL.
 Uploaded following files to the S3 Bucket:
 - index.html
 - error.html
-- style.css
-- script.js / Images
 
 ![Step 5 - Upload files](Screenshot%20(36).png)
 
