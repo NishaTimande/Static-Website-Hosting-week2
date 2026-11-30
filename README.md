@@ -50,12 +50,12 @@ Uploaded following files to the S3 Bucket:
 - style.css
 - script.js / Images
 
-![Step 5 - Index and Error Document](Screenshot%20(36).png)
+![Step 5 - Upload files](Screenshot%20(36).png)
 
 ### Step 6: Add a Bucket Policy to Allow Public GetObject Access
 Went to Permissions > Bucket Policy and added below policy:
 
-![Step 5 - Index and Error Document](Screenshot%20(36).png)
+![Step 6 - Bucket Policy](Screenshot%20(37).png)
 
 ### Step 7: Copy the S3 Website Endpoint URL
 - Went to Properties > Static Website Hosting
