@@ -42,7 +42,7 @@ Website is live and working successfully on S3 Endpoint URL.
 - Error Document: error.html
 - Saved Changes
 
-![Step 4 - Index and Error Document](Screenshot%20(34).png)
+![Step 4 - Index and Error Document](Screenshot%20(36).png)
 
 ### Step 5: Upload All Website Files to the Bucket
 Uploaded following files to the S3 Bucket:
