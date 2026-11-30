@@ -48,7 +48,7 @@ Uploaded following files to the S3 Bucket:
 - index.html
 - error.html
 
-![Step 5 - Upload files](Screenshot%20(36).png)
+![Step 5 - Upload files](Screenshot%20(35).png)
 
 ### Step 6: Add a Bucket Policy to Allow Public GetObject Access
 Went to Permissions > Bucket Policy and added below policy:
