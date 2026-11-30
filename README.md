@@ -42,7 +42,6 @@ Website is live and working successfully on S3 Endpoint URL.
 - Error Document: error.html
 - Saved Changes
 
-![Step 4 - Index and Error Document](Screenshot%20(36).png)
 
 ### Step 5: Upload All Website Files to the Bucket
 Uploaded following files to the S3 Bucket:
@@ -51,25 +50,12 @@ Uploaded following files to the S3 Bucket:
 - style.css
 - script.js / Images
 
-![Step 5 - Upload Files](./screenshots/step5-upload-files.png)
+![Step 5 - Index and Error Document](Screenshot%20(36).png)
 
 ### Step 6: Add a Bucket Policy to Allow Public GetObject Access
 Went to Permissions > Bucket Policy and added below policy:
 
-    {
-      "Version": "2012-10-17",
-      "Statement": [
-        {
-          "Sid": "PublicReadGetObject",
-          "Effect": "Allow",
-          "Principal": "*",
-          "Action": "s3:GetObject",
-          "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME/*"
-        }
-      ]
-    }
-
-![Step 6 - Bucket Policy](./screenshots/step6-bucket-policy.png)
+![Step 5 - Index and Error Document](Screenshot%20(36).png)
 
 ### Step 7: Copy the S3 Website Endpoint URL
 - Went to Properties > Static Website Hosting
