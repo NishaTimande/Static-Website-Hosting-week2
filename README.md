@@ -60,7 +60,7 @@ Went to Permissions > Bucket Policy and added below policy:
 - Copied the Bucket Website Endpoint URL
 http://nisha-static-website-123.s3-website-ap-southeast-2.amazonaws.com
 
-![Step 7 - Endpoint URL](Screenshot%20(37).png)
+![Step 7 - Endpoint URL](Screenshot%20(35).png)
 
 ### Step 8: Visit the Endpoint in a Browser to Verify the Site Loads
 - Pasted Endpoint URL in Browser
