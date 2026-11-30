@@ -58,8 +58,9 @@ Went to Permissions > Bucket Policy and added below policy:
 ### Step 7: Copy the S3 Website Endpoint URL
 - Went to Properties > Static Website Hosting
 - Copied the Bucket Website Endpoint URL
+http://nisha-static-website-123.s3-website-ap-southeast-2.amazonaws.com
 
-![Step 7 - Endpoint URL](./screenshots/step7-endpoint-url.png)
+![Step 7 - Endpoint URL](Screenshot%20(37).png)
 
 ### Step 8: Visit the Endpoint in a Browser to Verify the Site Loads
 - Pasted Endpoint URL in Browser
